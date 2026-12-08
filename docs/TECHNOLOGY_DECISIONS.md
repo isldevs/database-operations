@@ -11,7 +11,7 @@
 | Area | Chosen technology | Reason |
 |---|---|---|
 | Language and runtime | Java 25 LTS | Modern Java platform and enterprise support |
-| Framework | Spring Boot 4.1.2 | HTTP APIs, security, JDBC, and observability |
+| Framework | Spring Boot 4.2.0 | HTTP APIs, security, JDBC, and observability |
 | Build | Gradle Wrapper, version catalog, dependency locking | Reproducible dependency management |
 | Metadata persistence | Oracle, Flyway, JdbcClient | Portal architecture alignment and explicit SQL |
 | Operational databases | Oracle and PostgreSQL | Approved multi-engine database operations |

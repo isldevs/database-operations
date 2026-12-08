@@ -2,7 +2,7 @@
 [versions]
 
 # Primary application platform
-spring-boot = "4.1.2"
+spring-boot = "4.2.0"
 
 # Security-related dependency overrides.
 # Review against the Spring Boot BOM and published security

@@ -192,13 +192,13 @@ three logical datasources, and seven operational mappings.
 
 | Project | Datasource | Engine | Environment |
 |---|---|---|---|
-| WING_CORE | CORE_DB | ORACLE | UAT |
-| WING_CORE | CORE_DB | ORACLE | STAGE |
-| WING_CORE | CORE_DB | ORACLE | STAGE2 |
-| WING_CORE | CORE_DB | ORACLE | STAGE3 |
-| WING_PERSONA | PERSONA_DB | ORACLE | UAT |
-| WING_PERSONA | PERSONA_DB | ORACLE | STAGE |
-| WING_PAYMENT | PAYMENT_DB | POSTGRESQL | STAGE3 |
+| ISLDEVS_CORE | CORE_DB | ORACLE | UAT |
+| ISLDEVS_CORE | CORE_DB | ORACLE | STAGE |
+| ISLDEVS_CORE | CORE_DB | ORACLE | STAGE2 |
+| ISLDEVS_CORE | CORE_DB | ORACLE | STAGE3 |
+| ISLDEVS_PERSONA | PERSONA_DB | ORACLE | UAT |
+| ISLDEVS_PERSONA | PERSONA_DB | ORACLE | STAGE |
+| ISLDEVS_PAYMENT | PAYMENT_DB | POSTGRESQL | STAGE3 |
 
 The local PAYMENT_DB target uses a dedicated PostgreSQL database:
 
@@ -223,7 +223,7 @@ datasource secret reference.
 Example:
 
 ```text
-projects/WING_PAYMENT/environments/STAGE3/data-sources/PAYMENT_DB
+projects/ISLDEVS_PAYMENT/environments/STAGE3/data-sources/PAYMENT_DB
 ```
 
 Required secret fields:

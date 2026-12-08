@@ -308,13 +308,13 @@ seven operational datasource mappings:
 
 | Project | Datasource | Engine | Environment | Connectivity |
 |---|---|---|---|---|
-| WING_CORE | CORE_DB | ORACLE | UAT | PASS |
-| WING_CORE | CORE_DB | ORACLE | STAGE | PASS |
-| WING_CORE | CORE_DB | ORACLE | STAGE2 | PASS |
-| WING_CORE | CORE_DB | ORACLE | STAGE3 | PASS |
-| WING_PERSONA | PERSONA_DB | ORACLE | UAT | PASS |
-| WING_PERSONA | PERSONA_DB | ORACLE | STAGE | PASS |
-| WING_PAYMENT | PAYMENT_DB | POSTGRESQL | STAGE3 | PASS |
+| ISLDEVS_CORE | CORE_DB | ORACLE | UAT | PASS |
+| ISLDEVS_CORE | CORE_DB | ORACLE | STAGE | PASS |
+| ISLDEVS_CORE | CORE_DB | ORACLE | STAGE2 | PASS |
+| ISLDEVS_CORE | CORE_DB | ORACLE | STAGE3 | PASS |
+| ISLDEVS_PERSONA | PERSONA_DB | ORACLE | UAT | PASS |
+| ISLDEVS_PERSONA | PERSONA_DB | ORACLE | STAGE | PASS |
+| ISLDEVS_PAYMENT | PAYMENT_DB | POSTGRESQL | STAGE3 | PASS |
 
 Final local connectivity summary:
 
@@ -400,7 +400,7 @@ Approved target configuration:
 
 Vault secret reference:
 
-    projects/WING_PAYMENT/environments/STAGE3/data-sources/PAYMENT_DB
+    projects/ISLDEVS_PAYMENT/environments/STAGE3/data-sources/PAYMENT_DB
 
 The secret was updated to payment_app using KV v2
 check-and-set protection.
@@ -597,13 +597,13 @@ Implementation checkpoint:
 
 | Project | Environment | Datasource | Engine | Duration | Result |
 |---|---|---|---|---:|---|
-| WING_CORE | UAT | CORE_DB | ORACLE | 146 ms | PASS |
-| WING_CORE | STAGE | CORE_DB | ORACLE | 65 ms | PASS |
-| WING_CORE | STAGE2 | CORE_DB | ORACLE | 61 ms | PASS |
-| WING_CORE | STAGE3 | CORE_DB | ORACLE | 62 ms | PASS |
-| WING_PERSONA | UAT | PERSONA_DB | ORACLE | 60 ms | PASS |
-| WING_PERSONA | STAGE | PERSONA_DB | ORACLE | 65 ms | PASS |
-| WING_PAYMENT | STAGE3 | PAYMENT_DB | POSTGRESQL | 170 ms | PASS |
+| ISLDEVS_CORE | UAT | CORE_DB | ORACLE | 146 ms | PASS |
+| ISLDEVS_CORE | STAGE | CORE_DB | ORACLE | 65 ms | PASS |
+| ISLDEVS_CORE | STAGE2 | CORE_DB | ORACLE | 61 ms | PASS |
+| ISLDEVS_CORE | STAGE3 | CORE_DB | ORACLE | 62 ms | PASS |
+| ISLDEVS_PERSONA | UAT | PERSONA_DB | ORACLE | 60 ms | PASS |
+| ISLDEVS_PERSONA | STAGE | PERSONA_DB | ORACLE | 65 ms | PASS |
+| ISLDEVS_PAYMENT | STAGE3 | PAYMENT_DB | POSTGRESQL | 170 ms | PASS |
 
 - Expected targets: 7
 - Connected targets: 7

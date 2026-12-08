@@ -38,7 +38,7 @@ class OperationalDataSourceResolverTests {
 
     private static final String PROJECT_ID = "project-1";
 
-    private static final String PROJECT_CODE = "WING_CORE";
+    private static final String PROJECT_CODE = "ISLDEVS_CORE";
 
     private static final String ENVIRONMENT_ID = "environment-1";
 
@@ -50,7 +50,7 @@ class OperationalDataSourceResolverTests {
 
     private static final String JDBC_URL = "jdbc:postgresql://127.0.0.1:5433/core";
 
-    private static final String SECRET_REF = "projects/WING_CORE/environments/UAT/data-sources/CORE_DB";
+    private static final String SECRET_REF = "projects/ISLDEVS_CORE/environments/UAT/data-sources/CORE_DB";
 
     private static final DataSourceKey KEY = new DataSourceKey(PROJECT_CODE,
                                                                Environment.UAT,
@@ -335,7 +335,7 @@ class OperationalDataSourceResolverTests {
 
     @ParameterizedTest
     @NullAndEmptySource
-    @ValueSource(strings = {" ", "projects/OTHER_PROJECT/environments/UAT/data-sources/CORE_DB", "projects/WING_CORE/environments/STAGE/data-sources/CORE_DB", "projects/WING_CORE/environments/UAT/data-sources/OTHER_DB", "projects/WING_CORE/environments/UAT/data-sources/CORE_DB/", "projects/WING_CORE/environments/UAT/data-sources/CORE_DB/../../OTHER_DB", "PROJECTS/WING_CORE/ENVIRONMENTS/UAT/DATA-SOURCES/CORE_DB"})
+    @ValueSource(strings = {" ", "projects/OTHER_PROJECT/environments/UAT/data-sources/CORE_DB", "projects/ISLDEVS_CORE/environments/STAGE/data-sources/CORE_DB", "projects/ISLDEVS_CORE/environments/UAT/data-sources/OTHER_DB", "projects/ISLDEVS_CORE/environments/UAT/data-sources/CORE_DB/", "projects/ISLDEVS_CORE/environments/UAT/data-sources/CORE_DB/../../OTHER_DB", "PROJECTS/ISLDEVS_CORE/ENVIRONMENTS/UAT/DATA-SOURCES/CORE_DB"})
     void rejectsNonCanonicalSecretReference(String secretRef) {
 
         givenTarget(fixture().secretRef(secretRef)

@@ -83,15 +83,15 @@ db-target-policy:
     # ==============================================================================
     # UAT
     # ==============================================================================
-    # WING_CORE
-    - project-code: WING_CORE
+    # ISLDEVS_CORE
+    - project-code: ISLDEVS_CORE
       environment: UAT
       data-source-code: CORE_DB
       engine: ORACLE
       jdbc-url: ${UAT_CORE_DB_JDBC_URL}
       non-production-confirmed: true
-    # WING_PERSONA
-    - project-code: WING_PERSONA
+    # ISLDEVS_PERSONA
+    - project-code: ISLDEVS_PERSONA
       environment: UAT
       data-source-code: PERSONA_DB
       engine: ORACLE
@@ -101,15 +101,15 @@ db-target-policy:
     # ==============================================================================
     # STAGE
     # ==============================================================================
-    # WING_CORE
-    - project-code: WING_CORE
+    # ISLDEVS_CORE
+    - project-code: ISLDEVS_CORE
       environment: STAGE
       data-source-code: CORE_DB
       engine: ORACLE
       jdbc-url: ${STAGE_CORE_DB_JDBC_URL}
       non-production-confirmed: true
-    # WING_PERSONA
-    - project-code: WING_PERSONA
+    # ISLDEVS_PERSONA
+    - project-code: ISLDEVS_PERSONA
       environment: STAGE
       data-source-code: PERSONA_DB
       engine: ORACLE
@@ -119,8 +119,8 @@ db-target-policy:
     # ==============================================================================
     # STAGE2
     # ==============================================================================
-    # WING_CORE
-    - project-code: WING_CORE
+    # ISLDEVS_CORE
+    - project-code: ISLDEVS_CORE
       environment: STAGE2
       data-source-code: CORE_DB
       engine: ORACLE
@@ -130,15 +130,15 @@ db-target-policy:
     # ==============================================================================
     # STAGE3
     # ==============================================================================
-    # WING_CORE
-    - project-code: WING_CORE
+    # ISLDEVS_CORE
+    - project-code: ISLDEVS_CORE
       environment: STAGE3
       data-source-code: CORE_DB
       engine: ORACLE
       jdbc-url: ${STAGE3_CORE_DB_JDBC_URL}
       non-production-confirmed: true
-    # WING_PAYMENT
-    - project-code: WING_PAYMENT
+    # ISLDEVS_PAYMENT
+    - project-code: ISLDEVS_PAYMENT
       environment: STAGE3
       data-source-code: PAYMENT_DB
       engine: POSTGRESQL

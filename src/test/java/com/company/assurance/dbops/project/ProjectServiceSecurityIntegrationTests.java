@@ -70,7 +70,7 @@ public class ProjectServiceSecurityIntegrationTests {
 
         var response = projectService.createProject(request());
 
-        assertEquals("WING_CORE", response.projectCode());
+        assertEquals("ISLDEVS_CORE", response.projectCode());
         assertEquals(USER_ID, response.createdBy());
 
         verify(projectRepository).insert(any(Project.class));
@@ -113,7 +113,7 @@ public class ProjectServiceSecurityIntegrationTests {
 
     private static CreateProjectRequest request() {
 
-        return new CreateProjectRequest("wing_core",
+        return new CreateProjectRequest("isldevs_core",
                                         "Core Banking",
                                         "Core Team");
     }

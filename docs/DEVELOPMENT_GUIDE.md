@@ -165,13 +165,13 @@ codes.
 
 Example:
 
-    projects/WING_PAYMENT/environments/STAGE3/data-sources/PAYMENT_DB
+    projects/ISLDEVS_PAYMENT/environments/STAGE3/data-sources/PAYMENT_DB
 
 The dev profile uses the kv mount.
 
 The corresponding local Vault API path is:
 
-    /v1/kv/data/projects/WING_PAYMENT/environments/STAGE3/data-sources/PAYMENT_DB
+    /v1/kv/data/projects/ISLDEVS_PAYMENT/environments/STAGE3/data-sources/PAYMENT_DB
 
 Each secret requires username and password fields.
 

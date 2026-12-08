@@ -117,7 +117,7 @@ Standard response envelope (from the module design doc):
 ```json
 {
   "success": true,
-  "data": { "projectId": "...", "projectCode": "WING_CORE" },
+  "data": { "projectId": "...", "projectCode": "ISLDEVS_CORE" },
   "correlationId": "corr-123"
 }
 ```
@@ -383,7 +383,7 @@ Environment identifiers remain independent of database engine.
 
 | Property | Configuration |
 |---|---|
-| Project | WING_PAYMENT |
+| Project | ISLDEVS_PAYMENT |
 | Environment | STAGE3 |
 | Logical datasource | PAYMENT_DB |
 | Database | payment_db |

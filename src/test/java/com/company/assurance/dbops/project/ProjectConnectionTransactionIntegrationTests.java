@@ -45,13 +45,13 @@ public class ProjectConnectionTransactionIntegrationTests {
 
     private static final String USER_ID = "connection-test-user";
     private static final String PROJECT_ID = "project-1";
-    private static final String PROJECT_CODE = "WING_CORE";
+    private static final String PROJECT_CODE = "ISLDEVS_CORE";
     private static final String MAPPING_ID = "mapping-1";
-    private static final String DATA_SOURCE_CODE = "CORE_DB_WING";
+    private static final String DATA_SOURCE_CODE = "CORE_DB_ISLDEVS";
 
     private static final String JDBC_URL = "jdbc:postgresql://127.0.0.1:5433/uat_core";
 
-    private static final String SECRET_REF = "projects/WING_CORE/environments/UAT/data-sources/CORE_DB_WING";
+    private static final String SECRET_REF = "projects/ISLDEVS_CORE/environments/UAT/data-sources/CORE_DB_ISLDEVS";
 
     private static final String DATABASE_USERNAME = "app_user";
 

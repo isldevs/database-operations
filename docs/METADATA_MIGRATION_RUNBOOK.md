@@ -372,7 +372,7 @@ The local operational target was separated as follows:
 
 | Property | Configuration |
 |---|---|
-| Project | WING_PAYMENT |
+| Project | ISLDEVS_PAYMENT |
 | Environment | STAGE3 |
 | Datasource | PAYMENT_DB |
 | Database | payment_db |
@@ -433,7 +433,7 @@ and target configuration.
 
 Vault secret reference:
 
-    projects/WING_PAYMENT/environments/STAGE3/data-sources/PAYMENT_DB
+    projects/ISLDEVS_PAYMENT/environments/STAGE3/data-sources/PAYMENT_DB
 
 Store the restricted payment_app credential in Vault.
 

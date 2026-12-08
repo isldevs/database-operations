@@ -8,7 +8,8 @@ import com.company.assurance.dbops.environment.Environment;
 
 /**
  * We need to normalize the project code, environment, and data source code to ensure consistency
- * and validation. {@code @example} -wing_core / UAT / wing_core -WING_CORE / UAT / WING_CORE
+ * and validation. {@code @example} -isldevs_core / UAT / isldevs_core -ISLDEVS_CORE / UAT /
+ * ISLDEVS_CORE
  *
  * @param projectCode
  * @param environment

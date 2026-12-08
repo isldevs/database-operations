@@ -75,7 +75,7 @@ class CorrelationIdFilterTests {
     class ValidCorrelationIds {
 
         @ParameterizedTest
-        @ValueSource(strings = {"79c3e403-22f2-438f-a987-483108a0a721", "WING_PAYMENT_123456", "gateway.request-123", "request_123", "Request-ABC-123", "ABC123", "abc123", "123456", "A", "0", "a.b_c-d"})
+        @ValueSource(strings = {"79c3e403-22f2-438f-a987-483108a0a721", "ISLDEVS_PAYMENT_123456", "gateway.request-123", "request_123", "Request-ABC-123", "ABC123", "abc123", "123456", "A", "0", "a.b_c-d"})
         void preservesValidCorrelationId(String correlationId) throws Exception {
 
             request.addHeader(HEADER, correlationId);

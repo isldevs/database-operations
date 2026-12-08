@@ -478,7 +478,7 @@ The original PostgreSQL source remains preserved for recovery.
 
 ### Post-migration operational configuration changes
 
-The WING_PAYMENT / STAGE3 / PAYMENT_DB mapping was deliberately
+The ISLDEVS_PAYMENT / STAGE3 / PAYMENT_DB mapping was deliberately
 changed after successful metadata reconciliation.
 
 Previous JDBC URL:

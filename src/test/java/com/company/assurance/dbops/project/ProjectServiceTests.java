@@ -79,7 +79,7 @@ public class ProjectServiceTests {
 
     private static final String USER_ID = "test-user";
     private static final String PROJECT_ID = "project-1";
-    private static final String PROJECT_CODE = "WING_CORE";
+    private static final String PROJECT_CODE = "ISLDEVS_CORE";
     private static final String ENVIRONMENT_ID = "env-uat";
     private static final String DATA_SOURCE_ID = "source-1";
     private static final String DATA_SOURCE_CODE = "CORE_DB";
@@ -87,7 +87,7 @@ public class ProjectServiceTests {
 
     private static final String JDBC_URL = "jdbc:postgresql://127.0.0.1:5433/core";
 
-    private static final String SECRET_REF = "projects/WING_CORE/environments/UAT/data-sources/CORE_DB";
+    private static final String SECRET_REF = "projects/ISLDEVS_CORE/environments/UAT/data-sources/CORE_DB";
 
     private static final String DATABASE_USERNAME = "app_user";
 
@@ -154,7 +154,7 @@ public class ProjectServiceTests {
 
         when(authorizationService.requireAuthenticatedUserId()).thenReturn(USER_ID);
 
-        var response = projectService.createProject(new CreateProjectRequest("wing_core",
+        var response = projectService.createProject(new CreateProjectRequest("isldevs_core",
                                                                              "Core Banking",
                                                                              "Core Team"));
 
@@ -190,7 +190,7 @@ public class ProjectServiceTests {
 
         when(authorizationService.requireAuthenticatedUserId()).thenReturn(USER_ID);
 
-        var response = projectService.createProject(new CreateProjectRequest("wing_core",
+        var response = projectService.createProject(new CreateProjectRequest("isldevs_core",
                                                                              "Core Banking",
                                                                              "Core Team",
                                                                              PromotionMode.INDEPENDENT));
@@ -213,7 +213,7 @@ public class ProjectServiceTests {
 
         when(authorizationService.requireAuthenticatedUserId()).thenReturn(USER_ID);
 
-        projectService.createProject(new CreateProjectRequest("wing_core",
+        projectService.createProject(new CreateProjectRequest("isldevs_core",
                                                               "Core Banking",
                                                               "Core Team"));
 

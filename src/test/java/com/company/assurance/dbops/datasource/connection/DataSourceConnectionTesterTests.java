@@ -39,7 +39,7 @@ import static org.mockito.Mockito.when;
 
 class DataSourceConnectionTesterTests {
 
-    private static final DataSourceKey KEY = new DataSourceKey("WING_CORE",
+    private static final DataSourceKey KEY = new DataSourceKey("ISLDEVS_CORE",
                                                                Environment.UAT,
                                                                "CORE_DB");
 
@@ -56,7 +56,7 @@ class DataSourceConnectionTesterTests {
     @BeforeEach
     void setUp() {
 
-        OperationalDataSourcePolicyProperties policy = new OperationalDataSourcePolicyProperties(List.of(new AllowedOperationalDataSource("WING_CORE",
+        OperationalDataSourcePolicyProperties policy = new OperationalDataSourcePolicyProperties(List.of(new AllowedOperationalDataSource("ISLDEVS_CORE",
                                                                                                                                           Environment.UAT,
                                                                                                                                           "CORE_DB",
                                                                                                                                           DatabaseEngine.POSTGRESQL,
@@ -105,7 +105,7 @@ class DataSourceConnectionTesterTests {
     @Test
     void rejectsUnapprovedDataSourceKey() {
 
-        DataSourceKey unapprovedKey = new DataSourceKey("WING_PAYMENT",
+        DataSourceKey unapprovedKey = new DataSourceKey("ISLDEVS_PAYMENT",
                                                         Environment.UAT,
                                                         "PAYMENT_DB");
 

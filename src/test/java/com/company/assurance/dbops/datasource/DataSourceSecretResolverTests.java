@@ -23,7 +23,7 @@ class DataSourceSecretResolverTests {
         DataSourceSecretResolver resolver = new DataSourceSecretResolver(builder.build(),
                                                                          "local-token",
                                                                          "secret");
-        server.expect(requestTo("/v1/secret/data/projects/WING_CORE/environments/UAT/data-sources/CORE_DB"))
+        server.expect(requestTo("/v1/secret/data/projects/ISLDEVS_CORE/environments/UAT/data-sources/CORE_DB"))
                 .andExpect(header("X-Vault-Token", "local-token"))
                 .andRespond(withSuccess("""
                                         {
@@ -37,7 +37,7 @@ class DataSourceSecretResolverTests {
                                         }
                                         """, MediaType.APPLICATION_JSON));
 
-        DatabaseCredentials credentials = resolver.resolve("projects/WING_CORE/environments/UAT/data-sources/CORE_DB");
+        DatabaseCredentials credentials = resolver.resolve("projects/ISLDEVS_CORE/environments/UAT/data-sources/CORE_DB");
         assertEquals("test-user", credentials.username());
         assertEquals("test-password", new String(credentials.password()));
         credentials.clearPassword();

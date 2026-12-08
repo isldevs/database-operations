@@ -15,7 +15,7 @@ class ProjectDataSourceSecretRefFactoryTests {
     void createsNormalizedSecretRefForProjectDatasourceMappingOnly() {
         ProjectDataSourceSecretRefFactory factory = new ProjectDataSourceSecretRefFactory(TEMPLATE);
 
-        assertEquals("projects/WING_CORE/environments/UAT/data-sources/CORE_DB", factory.forMapping("wing_core", "uat", "CORE_DB"));
+        assertEquals("projects/ISLDEVS_CORE/environments/UAT/data-sources/CORE_DB", factory.forMapping("isldevs_core", "uat", "CORE_DB"));
         assertEquals("projects/ORACLE/environments/UAT/data-sources/ORACLE_DB", factory.forMapping("oracle", "uat", "ORACLE_DB"));
     }
 
@@ -23,6 +23,6 @@ class ProjectDataSourceSecretRefFactoryTests {
     void rejectsUnsafePathSegmentsAndInvalidTemplates() {
         assertThrows(IllegalArgumentException.class, () -> new ProjectDataSourceSecretRefFactory("projects/{PROJECT_CODE}/../{ENVIRONMENT}/{DATA_SOURCE}"));
         ProjectDataSourceSecretRefFactory factory = new ProjectDataSourceSecretRefFactory(TEMPLATE);
-        assertThrows(IllegalArgumentException.class, () -> factory.forMapping("WING/CORE", "UAT", "CORE_DB"));
+        assertThrows(IllegalArgumentException.class, () -> factory.forMapping("ISLDEVS/CORE", "UAT", "CORE_DB"));
     }
 }

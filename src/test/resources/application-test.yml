@@ -45,23 +45,23 @@ db-operations:
 db-target-policy:
   approved-targets:
 
-    - project-code: WING_CORE
+    - project-code: ISLDEVS_CORE
       environment: UAT
-      data-source-code: CORE_DB_WING
+      data-source-code: CORE_DB_ISLDEVS
       engine: POSTGRESQL
       jdbc-url: jdbc:postgresql://127.0.0.1:5433/uat_core
       non-production-confirmed: true
 
-    - project-code: WING_CORE
+    - project-code: ISLDEVS_CORE
       environment: UAT
-      data-source-code: PERSONA_DB_WING
+      data-source-code: PERSONA_DB_ISLDEVS
       engine: POSTGRESQL
       jdbc-url: jdbc:postgresql://127.0.0.1:5433/uat_persona
       non-production-confirmed: true
 
-    - project-code: WING_CORE
+    - project-code: ISLDEVS_CORE
       environment: STAGE
-      data-source-code: CORE_DB_WING
+      data-source-code: CORE_DB_ISLDEVS
       engine: POSTGRESQL
       jdbc-url: jdbc:postgresql://127.0.0.1:5433/stage_core
       non-production-confirmed: true

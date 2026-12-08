@@ -75,14 +75,14 @@ class ProjectApiIntegrationTests {
         MvcResult created = mockMvc.perform(post("/api/v1/projects").contentType(MediaType.APPLICATION_JSON)
                 .content("""
                          {
-                           "projectCode": "WING_CORE",
+                           "projectCode": "ISLDEVS_CORE",
                            "projectName": "Core Banking Platform",
                            "ownerName": "Core Banking Team"
                          }
                          """))
                 .andExpect(status().isCreated())
                 .andExpect(jsonPath("$.success").value(true))
-                .andExpect(jsonPath("$.data.projectCode").value("WING_CORE"))
+                .andExpect(jsonPath("$.data.projectCode").value("ISLDEVS_CORE"))
                 .andExpect(jsonPath("$.data.promotionMode").value("SEQUENTIAL"))
                 .andExpect(jsonPath("$.data.createdBy").value("test-user"))
                 .andReturn();
@@ -108,7 +108,7 @@ class ProjectApiIntegrationTests {
         mockMvc.perform(post("/api/v1/data-sources").contentType(MediaType.APPLICATION_JSON)
                 .content("""
                          {
-                           "dataSourceCode": "CORE_DB_WING",
+                           "dataSourceCode": "CORE_DB_ISLDEVS",
                            "dataSourceName": "Core Database",
                            "engine": "POSTGRESQL",
                            "description": "Core banking database"
@@ -119,7 +119,7 @@ class ProjectApiIntegrationTests {
         mockMvc.perform(post("/api/v1/data-sources").contentType(MediaType.APPLICATION_JSON)
                 .content("""
                          {
-                           "dataSourceCode": "PERSONA_DB_WING",
+                           "dataSourceCode": "PERSONA_DB_ISLDEVS",
                            "dataSourceName": "Persona Database",
                            "engine": "POSTGRESQL"
                          }
@@ -130,10 +130,10 @@ class ProjectApiIntegrationTests {
                 .content("""
                          {
                            "environment": "UAT",
-                           "dataSourceCode": "CORE_DB_WING",
+                           "dataSourceCode": "CORE_DB_ISLDEVS",
                            "schemaName": "core",
                            "jdbcUrl": "jdbc:postgresql://127.0.0.1:5433/uat_core",
-                           "secretRef": "projects/WING_CORE/environments/UAT/data-sources/CORE_DB_WING"
+                           "secretRef": "projects/ISLDEVS_CORE/environments/UAT/data-sources/CORE_DB_ISLDEVS"
                          }
                          """))
                 .andExpect(status().isCreated())
@@ -144,10 +144,10 @@ class ProjectApiIntegrationTests {
                 .content("""
                          {
                            "environment": "UAT",
-                           "dataSourceCode": "PERSONA_DB_WING",
+                           "dataSourceCode": "PERSONA_DB_ISLDEVS",
                            "schemaName": "persona",
                            "jdbcUrl": "jdbc:postgresql://127.0.0.1:5433/uat_persona",
-                           "secretRef": "projects/WING_CORE/environments/UAT/data-sources/PERSONA_DB_WING"
+                           "secretRef": "projects/ISLDEVS_CORE/environments/UAT/data-sources/PERSONA_DB_ISLDEVS"
                          }
                          """))
                 .andExpect(status().isCreated());
@@ -156,10 +156,10 @@ class ProjectApiIntegrationTests {
                 .content("""
                          {
                            "environment": "STAGE",
-                           "dataSourceCode": "CORE_DB_WING",
+                           "dataSourceCode": "CORE_DB_ISLDEVS",
                            "schemaName": "core",
                            "jdbcUrl": "jdbc:postgresql://127.0.0.1:5433/stage_core",
-                           "secretRef": "projects/WING_CORE/environments/STAGE/data-sources/CORE_DB_WING"
+                           "secretRef": "projects/ISLDEVS_CORE/environments/STAGE/data-sources/CORE_DB_ISLDEVS"
                          }
                          """))
                 .andExpect(status().isCreated());
